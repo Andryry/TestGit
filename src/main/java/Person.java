@@ -1,10 +1,12 @@
 public class Person {
     String name;
     int age;
+    String surname;
 
     public Person(String name, int age) {
         this.name = name;
         this.age = age;
+
     }
 
     @Override
@@ -14,4 +16,5 @@ public class Person {
                 ", age=" + age +
                 '}';
     }
+
 }
