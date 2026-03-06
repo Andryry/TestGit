@@ -1,0 +1,14 @@
+import java.util.ArrayList;
+import java.util.List;
+
+public class CountList {
+
+    Person person;
+
+
+    public static void addPerson(Person person, List<Person> name){
+        name.add(person);
+        System.out.println(name + " add in array");
+    }
+
+}

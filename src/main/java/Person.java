@@ -14,4 +14,9 @@ public class Person {
                 ", age=" + age +
                 '}';
     }
+    public void sayHello (){
+        System.out.printf("Привет! Меня зовут %s, мне исполнилось %d", name,age);
+    }
+
+
 }
