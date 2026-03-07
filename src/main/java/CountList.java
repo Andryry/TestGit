@@ -8,7 +8,7 @@ public class CountList {
 
     public static void addPerson(Person person, List<Person> name){
         name.add(person);
-        System.out.println(name + " add in array");
+        System.out.println(person + " add in array");
     }
 
 }
