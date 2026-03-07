@@ -3,6 +3,7 @@ import java.util.logging.StreamHandler;
 public class Student {
     int age;
     String name;
+    double grade = 0;
 
     public Student() {
     }
@@ -27,4 +28,6 @@ public class Student {
     public void setName(String name) {
         this.name = name;
     }
+
+
 }
