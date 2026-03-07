@@ -26,5 +26,7 @@ public class Student extends  Person{
         this.name = name;
     }
 
-
+public void printInfo (){
+    System.out.println("Привет, МЕДВЕД!");
+}
 }
