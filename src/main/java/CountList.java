@@ -6,7 +6,7 @@ public class CountList {
     Person person;
 
 
-    public static void addPerson(Person person, List<Person> name){
+    public static void addPerson(Person person, List<? super Person> name){
         name.add(person);
         System.out.println(name + " add in array");
     }
