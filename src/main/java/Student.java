@@ -1,17 +1,14 @@
 import java.util.logging.StreamHandler;
 
-public class Student {
+public class Student extends  Person{
     int age;
     String name;
     double grade = 0;
 
-    public Student() {
+    public Student(String name, int age) {
+        super(name, age);
     }
 
-    public Student(int age, String name) {
-        this.age = age;
-        this.name = name;
-    }
 
     public int getAge() {
         return age;
